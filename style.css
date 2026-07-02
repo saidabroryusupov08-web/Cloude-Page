@@ -1,0 +1,249 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* Kunduzgi fon (defolt) */
+body {
+  background-color: white;
+  color: black;
+}
+
+/* Tungi fon */
+body.tungi-rejim {
+  background-color: black;
+  color: white;
+}
+.btn-first{
+    transition: all ease-in-out 1s;
+    background: #F7B2B7;
+    color: #302E3F;
+    border-radius: 20px 0px 20px 20px;
+    border: none;
+    width: 120px;
+    height: 40px;
+}
+.btn-first:hover{
+    border-radius: 0px 20px 20px 20px;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+nav{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+}
+.header-nav-card{
+    align-items: center;
+    display: flex;
+}
+.header-btn-1{
+    margin-left: 20px;
+    background-color: #fff;
+    border: 2px solid #000;
+    width: 100px;
+    height: 35px;
+    border-radius: 20px;
+}
+.header-btn-2{
+    background-color: #000;
+    color: #fff;
+    border-radius: 20px;
+    width: 150px;
+    height: 40px;
+    border: none;
+    margin-left: 10px;
+}
+.header-children-cards-1{
+    width: 480px;
+    height: 500px;
+    /* border: 2px solid red; */
+}
+.header-children-cards-1 h1{
+    font-size: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.header-children-cards-1 p{
+    margin-top: 40px;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+.strong-header{
+    margin-top: 60px;
+    display:block;
+}
+.header-children-cards-1 button{
+    margin-top: 20px;
+    background: #000;
+    color: #fff;
+    border-radius: 20px;
+    width: 130px;
+    height: 40px;
+    border: none;
+}
+.header-dad-card{
+    margin-top: 80px;
+    align-items: center;
+    /* justify-content: center; */
+    display: flex;
+}
+.big-dad-card{
+    margin-top: 100px;
+    display: flex;
+    gap: 50px;
+}
+.header-card-1{
+    /* margin-top: 100px; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.header-card-1 h1{
+    font-size: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.header-card-1 p{
+    margin-top: 40px;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+} 
+.main-h1{
+    font-size: 50px;
+    margin-top: 150px;
+}
+.main-dad-card{
+    margin-top: 70px;
+    justify-content: space-between;
+    display: flex;
+    gap: 50px;
+}
+.children-box{
+    /* display: flex; */
+    /* flex-direction: column; */
+    width: 400px;
+    /* border: 2px solid red; */
+    height: 300px;
+}
+.children-box h2{
+    margin-top: 30px;
+}
+.children-box p{
+    font-size: 17px;
+    width: 250px;
+    text-align: start;
+    margin-top: 30px;
+}
+.children-box button{
+    margin-top: 150px;
+    width: 170px;
+    height: 40px;
+    background-color: #F7B2B7;
+    color: #000;
+    border: none;
+    border-radius: 20px;
+}
+.section{
+    background-color: #FDECED;
+    width: 1521px;
+    height: 590px;
+    margin-top: 300px;
+}
+.section-dad{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.section-h1{
+    padding-top: 70px;
+}
+.section-childrens p {
+    margin-top: 30px;
+    width: 300px;
+}
+.section-childrens h2{
+    margin-top: 20px;
+}
+.box-join{
+    /* align-items: center; */
+    margin-top: 120px;
+    display: flex;
+    gap: 120px;
+    /* justify-content: space-between; */
+}
+.box-join h1{
+    margin-top: 50px;
+}
+.card-dad-secrion{
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-between;
+}
+.card-hub{
+    display: flex;
+    flex-direction: column;
+    width: 420px;
+}
+.card-hub h1{
+    margin-top: 80px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.card-hub p{
+    margin-top: 30px;
+    font-size: 17px;
+}
+.card-hub button{
+    background-color: #F7B2B7;
+    color: #000;
+    border-radius: 20px;
+    border: none;
+    width: 100px;
+    height: 30px;
+    margin-top: 70px;
+}
+.container-children{
+    margin-top: 200px;
+    height: 300px;
+    border-radius: 20px;
+    background-color: #8BD4D6;
+}
+.other-card{
+    margin-left: 150px;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px   ;
+}
+.other-card p{
+    font-size: 18px;
+}
+.other-card h1{
+    font-size: 45px;
+}
+.other-btn{
+    background-color: #000;
+    border-radius: 20px;
+    border: none;
+    color: #fff;
+    width: 120px;
+    height: 35px;
+    margin-left: 1000px;
+}
+.bacround{
+    background-color: #302E3F;
+    width: 1521px;
+    height: 500px;
+}
